@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Community health outreach in a rural village">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B8C5A"/>
+      <stop offset="100%" stop-color="#2F6B85"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g)"/>
+  <g transform="translate(560.0,292.0)" fill="rgba(255,255,255,0.4)">
+        <path d="M40 74 C10 52 0 34 0 20 C0 6 12 -2 24 -2 C32 -2 38 3 40 10 C42 3 48 -2 56 -2 C68 -2 80 6 80 20 C80 34 70 52 40 74 Z"/>
+        </g>
+  <text x="50%" y="676" font-family="Verdana, sans-serif" font-size="37" fill="#ffffff" text-anchor="middle" opacity="0.95">Community health outreach in a rural village</text>
+</svg>

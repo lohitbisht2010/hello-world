@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Rohan Mehta, Programs Director">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C8CA8"/>
+      <stop offset="100%" stop-color="#2F6B85"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <circle cx="200.0" cy="180.0" r="46" fill="rgba(255,255,255,0.35)"/>
+  <text x="50%" y="376" font-family="Verdana, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" opacity="0.95">Rohan Mehta, Programs Director</text>
+</svg>
